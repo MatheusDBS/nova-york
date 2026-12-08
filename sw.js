@@ -1,5 +1,5 @@
 // Offline: serve from cache first, refresh the cache in the background when online.
-const CACHE = 'nyc-v2';
+const CACHE = 'nyc-v3';
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html'])));
